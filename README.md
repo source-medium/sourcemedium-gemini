@@ -8,7 +8,7 @@ Query and analyze the commerce data your organization maintains in SourceMedium,
 - OAuth connection through SourceMedium's existing authorization flow, discovered automatically from the server.
 - An agent skill that starts with data context, prefers canonical metrics, bounds custom SQL, and reports assumptions.
 
-The server is read-only. It cannot change provider settings, credentials, connections, or warehouse data. No Google Cloud project, `gcloud` login, or BigQuery credential is required: your SourceMedium organization membership determines what the server can reach.
+Your warehouse, Shopify, and Meta Ads data is read-only: the server cannot change your store, ad accounts, credentials, connections, or warehouse data. If your role allows it, you can ask the agent to change some things inside SourceMedium, such as adding raw tables or scheduling a report that emails you. See [what each tool does and who can use it](https://sourcemedium.com/docs/ai-analyst/mcp-tools). No Google Cloud project, `gcloud` login, or BigQuery credential is required: your SourceMedium organization membership determines what the server can reach.
 
 ## Install
 
